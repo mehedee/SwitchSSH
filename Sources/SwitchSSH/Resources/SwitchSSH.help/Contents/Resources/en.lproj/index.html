@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="AppleTitle" content="com.workerslab.switchssh.help">
+  <meta name="description" content="SwitchSSH Help for SSH keys, accounts, repositories, agent identities, encrypted backups, security, recovery, and settings.">
+  <meta name="keywords" content="SwitchSSH, SSH, keys, hosts, accounts, repositories, repo, Git, backup, Touch ID, settings">
+  <title>SwitchSSH Help</title>
+  <style>
+    :root{color-scheme:light dark;--accent:#39a7d8;--card:rgba(127,127,127,.10);--border:rgba(127,127,127,.25)}
+    body{font:15px -apple-system,BlinkMacSystemFont,sans-serif;line-height:1.55;max-width:920px;margin:0 auto;padding:40px 28px;color:CanvasText;background:Canvas}
+    h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px}.lead{font-size:18px;color:GrayText;margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.card{display:block;padding:18px;border:1px solid var(--border);border-radius:14px;background:var(--card);color:inherit;text-decoration:none}.card:hover{border-color:var(--accent)}.card strong{display:block;font-size:17px;margin-bottom:6px;color:var(--accent)}.tag{display:inline-block;border-radius:99px;padding:3px 9px;margin:3px 3px 0 0;background:rgba(57,167,216,.15);font-size:12px}footer{margin-top:38px;color:GrayText;border-top:1px solid var(--border);padding-top:18px}
+  </style>
+</head>
+<body>
+  <a id="index" name="index"></a>
+  <h1>SwitchSSH Help</h1>
+  <p class="lead">Control which SSH identity every Git repository uses—without uploading private keys or depending on SwitchSSH to remain open.</p>
+  <p><span class="tag">Local first</span><span class="tag">Per-repository identity</span><span class="tag">Encrypted backup</span><span class="tag">Touch ID</span></p>
+
+  <h2>Start and switch identities</h2>
+  <div class="grid">
+    <a class="card" href="pages/adding-keys.html"><strong>Add and maintain SSH keys</strong>Create Ed25519, RSA, or ECDSA keys and understand fingerprints, passphrases, health, and rotation.</a>
+    <a class="card" href="pages/switching-accounts.html"><strong>Switch personal and work accounts</strong>Choose a key and Git identity for each project, even on the same host.</a>
+    <a class="card" href="pages/per-repo-setup.html"><strong>Configure each repository</strong>Assign, verify, repair, unassign, clone, and pair Git author settings with an SSH account.</a>
+    <a class="card" href="pages/repository-intelligence.html"><strong>Discover repository health</strong>Scan bounded project roots, filter repositories, use suggestion rules, and review configuration drift.</a>
+  </div>
+
+  <h2>Protect and troubleshoot</h2>
+  <div class="grid">
+    <a class="card" href="pages/ssh-agent-and-trust.html"><strong>SSH Keys, agent and host trust</strong>Load managed identities and review known-host fingerprints without exposing passphrases.</a>
+    <a class="card" href="pages/backup-security-recovery.html"><strong>Backup, security, sync, and recovery</strong>Use encrypted archives, App Lock, metadata-only iCloud sync, and protected snapshots.</a>
+    <a class="card" href="pages/troubleshooting.html"><strong>Troubleshoot connections</strong>Resolve public-key denial, incorrect aliases, HTTPS remotes, missing paths, and drift.</a>
+    <a class="card" href="pages/settings.html"><strong>Settings reference</strong>Learn every General, Appearance, Security, Data &amp; Sync, and Help &amp; About option.</a>
+  </div>
+  <footer>SwitchSSH never displays private-key contents in Help, Diagnostics, or exported reports.</footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+.dmg-stage/
+.dmg-icon.iconset/
+.dmg-iconset/
+.signed-stage/
+*.dmg
+*.dmg.sha256
+*.provisionprofile
+*.p12
+*.cer
+.env
+# Internal working material (not published)
+plan/
+work/
+docs/artifacts/
