@@ -93,3 +93,7 @@ The first implementation targets macOS 13+ on Apple Silicon. It intentionally us
 - Audit records are local and redacted. No telemetry is collected.
 - Exports require a password and encrypt all manifest data. Private keys are opt-in.
 - The current built-in archive format uses PBKDF2-HMAC-SHA256 with AES-GCM; the file format is versioned for a future Argon2id migration.
+
+## License
+
+[MIT](LICENSE).
