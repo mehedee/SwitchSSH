@@ -1,8 +1,14 @@
 # SwitchSSH
 
-SwitchSSH is a native, local-first macOS Git SSH control center. It discovers SSH identities and Git repositories, creates deterministic accounts, diagnoses repository drift, recommends account assignments through confirmation-based rules, clones with an exact identity, and exports encrypted local backups.
+SwitchSSH is a Mac app for people who use more than one Git account. It gives each repository the right SSH key, name and email, so work commits don't go out under your personal account, or the other way round.
 
-Git-first capabilities include registered repository roots with bounded scanning, SSH and Git identity bundles, SSH-agent controls, key-health and rotation reminders, known-host review, a redacted audit history with Undo, optional metadata-only iCloud sync, and Touch ID app lock. No provider OAuth tokens, terminal emulator, or private-key cloud sync are used.
+- **Set it once:** choose an account for a repository, and Git uses it from then on. You can also clone a new repository with the right account from the start.
+- **Catch mix-ups:** SwitchSSH looks through the folders you choose, shows repositories whose settings no longer match their account, and suggests an account for others. You confirm before a suggestion is applied.
+- **Look after your keys:** load and unload keys, see which ones need attention or replacing, and review the servers your Mac trusts.
+- **Change your mind:** Activity keeps a history of changes, with Undo.
+- **Keep it private:** everything stays on your Mac unless you turn on iCloud sync, which never includes private keys. You can lock the app with Touch ID and save encrypted backups.
+
+SwitchSSH never asks to sign in to GitHub or any other Git provider. It works with the SSH and Git already on your Mac.
 
 ## Install
 
