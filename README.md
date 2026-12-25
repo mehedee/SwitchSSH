@@ -4,6 +4,20 @@ SwitchSSH is a native, local-first macOS Git SSH control center. It discovers SS
 
 Git-first capabilities include registered repository roots with bounded scanning, SSH and Git identity bundles, SSH-agent controls, key-health and rotation reminders, known-host review, a redacted audit history with Undo, optional metadata-only iCloud sync, and Touch ID app lock. No provider OAuth tokens, terminal emulator, or private-key cloud sync are used.
 
+## Install
+
+You need a Mac with Apple silicon and macOS 13 or later.
+
+1. Download the DMG from the [latest release](https://github.com/mehedee/SwitchSSH/releases/latest).
+2. Open it and drag SwitchSSH to Applications.
+3. Open SwitchSSH. It is signed by WorkersLab LLC and notarized by Apple.
+
+Or install it with Homebrew:
+
+```sh
+brew install --cask madebyghost/tap/switchssh
+```
+
 ## Connect your first repository
 
 1. Open Guided Setup and select a local Git repository. Setup can be resumed from Settings → General.
